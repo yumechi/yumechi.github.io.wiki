@@ -1,5 +1,10 @@
-Welcome to the yumechi.github.io wiki!
+# チケット駆動人生
 
 チケット駆動人生を始めたいと思う。色々やらなければいけないことをissueでまとめ、必要があればテキストを残す。（ディレクトリ名はチケット番号になりそう）
 
 あとは将来的に勉強したいこととかもここにメモかなあ。githubの使い方をここでもう一度おさらいしようと思う。
+
+
+## リンク
+ホームページ： https://yumechi0525.amebaownd.com/
+お題箱: http://odaibako.net/u/yumechi0525
